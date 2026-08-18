@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<!-- ─── Navbar Fragment ──────────────────────────── -->
+<nav th:fragment="navbar(activePage)" class="navbar">
+    <div class="container">
+        <a th:href="@{/}" class="navbar-brand">The <span>Barber</span></a>
+        <ul class="navbar-nav">
+            <li><a th:href="@{/}" th:classappend="${activePage == 'home'} ? 'active'">Inicio</a></li>
+            <li><a th:href="@{/login}" th:classappend="${activePage == 'login'} ? 'active'">Iniciar Sesión</a></li>
+            <li><a th:href="@{/register}" th:classappend="${activePage == 'register'} ? 'active'">Registrarse</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- ─── Footer Fragment ──────────────────────────── -->
+<footer th:fragment="footer" class="footer">
+    <div class="container">
+        <div class="footer-brand">The Barber</div>
+        <p>&copy; 2026 The Barber. Todos los derechos reservados.</p>
+        <ul class="footer-links">
+            <li><a th:href="@{/}">Inicio</a></li>
+            <li><a th:href="@{/login}">Login</a></li>
+            <li><a th:href="@{/register}">Registro</a></li>
+        </ul>
+    </div>
+</footer>
+
+</html>

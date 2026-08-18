@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Barber — Tu Estilo, Nuestra Pasión</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <div th:replace="~{fragments/layout :: navbar('home')}"></div>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Tu Estilo, <span class="gold">Nuestra Pasión</span></h1>
+            <p>Reservá tu turno en segundos. cortes modernos, ambiente clásico y la mejor experiencia en barbería.</p>
+            <div class="hero-buttons">
+                <a th:href="@{/register}" class="btn btn-primary">Reservar Ahora</a>
+                <a th:href="@{/login}" class="btn btn-outline">Ya tengo cuenta</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section" id="servicios">
+        <div class="section-title">
+            <h2>Nuestros Servicios</h2>
+            <div class="divider"></div>
+            <p>Trabajamos con pasión y precisión para que salgas siempre con la mejor imagen.</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">&#9986;</div>
+                <h3>Corte de Cabello</h3>
+                <div class="price">$3.500</div>
+                <p>Corte clásico o moderno, adaptado a tu estilo. Incluye lavado y peinado final.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">&#9998;</div>
+                <h3>Barba</h3>
+                <div class="price">$2.500</div>
+                <p>Diseño y perfilado de barba con navaja caliente. Producto premium incluido.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">&#10024;</div>
+                <h3>Corte + Barba</h3>
+                <div class="price">$5.000</div>
+                <p>El paquete completo para quien quiere dejar todo resuelto en una sola visita.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">&#9734;</div>
+                <h3>Premium Experience</h3>
+                <div class="price">$7.500</div>
+                <p>Corte, barba, lavado con masaje capilar, toalla caliente y styling profesional.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <div th:replace="~{fragments/layout :: footer}"></div>
+
+</body>
+</html>
